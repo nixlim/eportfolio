@@ -4,13 +4,13 @@
 
 ## e-Portfolio artefacts
 
-Placeholder links only. No assessed writing is stored here yet.
+Discussion posts and key-points notes are in [discussions/](discussions/). Other artefact folders are still placeholders.
 
 | Artefact | Units | Link |
 | --- | --- | --- |
-| Collaborative Discussion 1: Agent Based Systems | 1–3 | [discussions/](discussions/) |
+| Collaborative Discussion 1: Agent Based Systems | 1–3 | [discussions/cd1-agent-based-systems/](discussions/cd1-agent-based-systems/) |
 | Creating Agent Dialogues | 6 | [exercises/](exercises/) |
-| Collaborative Discussion 2: Agent Communication Languages | 5–7 | [discussions/](discussions/) |
+| Collaborative Discussion 2: Agent Communication Languages | 5–7 | [discussions/cd2-agent-communication-languages/](discussions/cd2-agent-communication-languages/) |
 | Creating Parse Trees | 8 | [exercises/](exercises/) |
 | Deep Learning in Action | 10 | [exercises/](exercises/) |
 | Collaborative Discussion 3: Deep Learning | 9–11 | [discussions/](discussions/) |
