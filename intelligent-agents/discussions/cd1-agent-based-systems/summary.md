@@ -1,38 +1,27 @@
-# Key points: Collaborative Discussion 1 — Agent Based Systems
+**Collaborative Discussion 1: Agent Based Systems** (Units 1–3). [initial-post](initial-post.md) · [peer-response-lushen](peer-response-lushen.md) · [peer-response-jorge](peer-response-jorge.md) · [summary-post](summary-post.md)
 
-Notes for Igor, not assessed text. Written 29 November 2026 from the Moodle threads. Classmates are named by first name only. Their posts are paraphrased, not copied.
+## Topic
 
-**Question.** Discuss what has led to the rise of agent-based systems and the benefits that this approach can offer to organisations. (Units 1–3; at least three references; Harvard.)
+What has led to the rise of agent-based systems, and what benefits can this approach offer organisations?
 
-**Forum:** [Collaborative Discussion 1](https://www.my-course.co.uk/mod/forum/view.php?id=1433977)  
-**Igor's thread:** [d=398546](https://www.my-course.co.uk/mod/forum/discuss.php?d=398546)
+## Key concepts
 
-## Igor's main arguments
+An agent is a system situated in an environment and capable of autonomous action to meet delegated objectives (Wooldridge, 2009). Much productivity evidence for AI applies equally to tools that simply return a prediction to a human. What distinguishes an agent is delegated autonomy and some authority — it is given a goal, decides how to pursue it, reacts to a changing environment, and can interact with other agents (Wooldridge, 2009; Jennings and Bussmann, 2003).
 
-In the [initial post](initial-post.md) (2 Nov), agent-based systems arise because software now runs across many devices and organisations with no central controller, because users increasingly state a goal rather than a procedure, and because those environments are dynamic, only partly observable and non-deterministic (Wooldridge, 2009). A conventional input–output program is a poor fit.
+Two architectural lineages sit behind current designs. Deliberative, belief-desire-intention agents come from resource-bounded practical reasoning, in which committing to intentions limits further deliberation while the world keeps changing (Bratman, Israel and Pollack, 1988). The hard choice is when to reconsider a plan: re-planning after every weak result wastes a limited budget; sticking with the first thin set of evidence is over-bold. Reactive architectures treat robust behaviour as emerging from layers of simple behaviours that use the world as their own model (Brooks, 1991). Most practical systems are hybrids (Wooldridge, 2009) — for example a deliberative outline of sub-questions paired with a reactive “search again if the evidence is thin” loop.
 
-Two lineages sit behind current models: deliberative BDI agents, which commit to intentions so they do not have to rethink every decision (Bratman, Israel and Pollack, 1988), and reactive agents, whose behaviour emerges from simple layers that use the world as their model (Brooks, 1991). Most practical systems are hybrids.
+## Arguments and trade-offs
 
-The organisational case is robustness and flexibility from decentralised control (Jennings, 2001), illustrated by Wang et al.'s (2016) smart factory, plus a separate use in simulation: agent-based models show bottom-up patterns that aggregate models hide, as in the Bank of England work (Turrell, 2016). The main cost is that emergent behaviour is hard to predict and test. Appropriate use means matching an agent's autonomy to the risk of the task.
+These systems have risen because software environments have changed (Wooldridge, 2009). Computing now runs across devices and organisations that nobody controls centrally; tasks have grown more complex, and users increasingly state a goal rather than a procedure; and those environments are dynamic, only partly observable and non-deterministic. A conventional program that maps inputs to outputs and then terminates is a poor fit.
 
-In the [peer response to Lushen](peer-response-lushen.md), Igor separated ordinary AI or analytics from agents proper: what is distinctive is delegated autonomy (and some authority). A governance framework is a trade-off over that autonomy — none, and the agent is slower than the human it was meant to relieve; too much, and local decisions can compound, as in Wang et al.'s deadlock until a light coordinator was added. Adjustable autonomy (Wooldridge, 2009) is one way to set the boundary.
+The organisational case is robustness and flexibility. Decentralising control means a failure in one part can degrade the system rather than halt it, and arrangements can be renegotiated as conditions change (Jennings, 2001; Jennings and Bussmann, 2003). A related use is simulation: agent-based models show emergent, bottom-up patterns that aggregate models hide, as in studies of bond-market redemption loops and housing-price cycles (Turrell, 2016).
 
-In the [peer response to Jorge](peer-response-jorge.md), Igor read Jorge's design as a hybrid: STORM's outline is deliberative, PaperQA's "search again" loop is reactive. That raises Bratman, Israel and Pollack's question of when a resource-bounded agent should reconsider its plan. He suggested a supervising agent, an action/recovery protocol, and an adversarial reviewer placed at the end, not between stages. He also warned that treating "no evidence retrieved" as "no evidence exists" is a closed-world assumption, which is unsafe for web retrieval (Russell and Norvig, 2021).
+The costs are real. Emergent behaviour is hard to predict and test (Jennings, 2001). In a simulated smart factory, machine, conveyor and product agents can negotiate customised orders, but a coordinator is still needed for global efficiency and to prevent deadlock (Wang et al., 2016). When agents disagree, the action that executes may simply be whichever one commits first; apparent teamwork can still be wrong. Conflicts need communication, negotiation and agreed protocols, as when agents adjust routes to avoid collisions (Keskin et al., 2024). Acting first is not the same as deciding well. Coordination has to be designed as carefully as the agents themselves.
 
-## Points raised in reply
+Governance is a trade-off over autonomy. Allow none, and the agent is slower than the human it was meant to relieve. Allow full autonomy, and the organisation accepts risk it cannot easily predict, because agents only partly control their environment and probabilistic actions compound (Wooldridge, 2009). Adjustable autonomy — handing control back when uncertainty or harm is high — is one way to set the boundary. Benefits also depend on whether staff can work with the system and still tell when human judgement is needed. Success should be judged not only by volume or time saved, but by accuracy, decision quality, and whether people remain willing to question recommendations (Dellermann et al., 2019).
 
-- **Lushen** (4 Nov, on the initial post): when agents disagree, organisations often have no process, so the action that executes is whichever agent's system commits first. Apparent teamwork can still produce incorrect results. Conflicts need communication, negotiation and agreed protocols; he pointed to agents negotiating path adjustments (Keskin et al., 2024).
-- **Stelios Sotiriadis** (11 Nov, on the initial post): praised the structure, the comparison of deliberative and reactive architectures, and the discussion of emergent behaviour. He asked how Igor would determine the appropriate level of agent autonomy in a high-risk organisational environment. Igor did not reply to this in the forum.
-- **Mark** (8 Nov, on Igor's response in Lushen's thread): agreed that there is an important difference between AI in general and agents given some autonomy. He added that benefits also depend on whether employees can work with the system and still tell when human judgement is needed, pointing to hybrid intelligence (Dellermann et al., 2019). Success should not be measured only by volume or time saved, but also by accuracy, decision quality, and whether staff remain willing to question the system's recommendations.
-- No reply was posted to Igor's response on Jorge's thread.
-
-## What Igor took from it
-
-The [summary post](summary-post.md) (8 Nov) shifts the emphasis from autonomy alone to coordination. Lushen's "whichever agent commits first" point exposed a gap: acting first is not the same as deciding well for the organisation, and apparent teamwork can still be wrong. Igor now finds explicit coordination more convincing than expecting agents simply to cooperate — for example negotiating route adjustments (Keskin et al., 2024), or pairing self-organising agents with a central coordinator to prevent imbalance and deadlock (Wang et al., 2016). The benefits still hold, but more cautiously, and only if coordination is designed as carefully as the agents, and each agent's freedom to act is matched to the cost of a wrong decision.
+Treating “no evidence retrieved” as “no evidence exists” applies a closed-world assumption, which is unsafe for incomplete knowledge such as web retrieval (Russell and Norvig, 2021). Logging queries and failed searches would distinguish an absence of evidence from an absence of coverage. Without a supervisor, a recovery protocol, and a final check of claims against retained evidence, a multi-step “agent” can collapse into a fixed pipeline rather than an agent in Wooldridge’s sense.
 
 ## Open questions
 
-- When should organisations let agents negotiate, and when should a supervisor intervene? (left open in the summary post)
-- How should the appropriate level of agent autonomy be set in a high-risk organisational environment? (tutor's question, unanswered in the forum)
-- Would Jorge extend the evidence record to include negative searches, and how would the agent decide it has searched enough?
-- How would Lushen's governance framework decide where adjustable autonomy sits?
+How should autonomy be set in a high-risk organisation, and when should agents negotiate rather than a supervisor intervening? When should a resource-bounded agent reconsider its plan? How does a governance framework decide where the boundary sits? Should an evidence record include negative searches, and how does the agent decide it has searched enough?
